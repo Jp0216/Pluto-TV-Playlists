@@ -13829,6 +13829,11 @@ Nobita et Doraemon trouvent le Passe-Partout qui permet à son détenteur d’en
         <desc>Elvis adapte ici à l'écran un personnage qu'il a bien connu dans la vie réelle : un G.I. chanteur en Allemagne de l'Ouest. Désireux d'ouvrir une boîte de nuit aux États-Unis après son retour, il prend part à un pari pour réunir l'argent nécessaire.</desc>
         <icon src="https://images.pluto.tv/series/64e5a498445a8a00134165ca/tile_1779649922425.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
+    <programme channel="5f8ed168f72fcd0007e56269" start="20261218123123 +0000" stop="20261218143623 +0000">
+        <title>La valse des pantins</title>
+        <desc>Un comique méconnu, pour se faire reconnaitre, enlève le présentateur d'un show télévisé et n'accepte de le libérer qu'à la condition de participer à son spectacle.</desc>
+        <icon src="https://images.pluto.tv/series/6062dc3aa224c9001bb8295c/tile_1768349881700.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
     <programme channel="5f8ed9461b35690007a0bc3a" start="20261218080359 +0000" stop="20261218085759 +0000">
         <title>PSI Factor, chroniques du paranormal: Le Baiser</title>
         <desc>L'équipe de l'O.S.I.R. enquête sur le meurtre étrange d'un inspecteur de police.</desc>
@@ -24388,6 +24393,11 @@ Une femelle guépard présente un abcès à une dent qu'il faut absolument soign
         <title>Au cœur de la tempête</title>
         <desc>Il y a 18 ans, April et Sean ont vu leurs parents mourir dans une tornade. Aujourd'hui, April, chasseuse d'ouragans, est hantée par ce drame. Lorsqu'une tornade menace sa fille et son frère, elle fera tout pour les protéger.</desc>
         <icon src="https://images.pluto.tv/series/670f6fba3d55320013159631/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="65a69ef53af63d000825e0ee" start="20261218203111 +0000" stop="20261218215914 +0000">
+        <title>Stormageddon</title>
+        <desc>Que se passe t-il quand un logiciel informatique très puissant se met à espionner le moindre de vos gestes et commence à penser comme un humain ? Il finit par prendre le contrôle. La fin du monde est proche…</desc>
+        <icon src="https://images.pluto.tv/series/670f6fbe3d553200131597db/tile_1778803572489.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
     <programme channel="65cca3e2ec452d0008af3a65" start="20261218155833 +0000" stop="20261218175304 +0000">
         <title>Johnny Guitar</title>
